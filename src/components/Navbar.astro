@@ -1,0 +1,27 @@
+---
+interface Props {
+  currentPage?: 'home' | 'gallery' | 'studio' | 'journal' | 'contact';
+}
+
+const { currentPage } = Astro.props;
+
+const activeClass = "font-['Noto_Serif'] tracking-tight text-sm text-[#775a19] border-b border-[#775a19] pb-1 transition-opacity duration-500 hover:opacity-70";
+const inactiveClass = "font-['Noto_Serif'] tracking-tight text-sm text-[#5f5e5e] dark:text-[#a7a5a4] hover:text-[#1b1c1c] dark:hover:text-[#fcf9f8] transition-opacity duration-500 hover:opacity-70";
+---
+
+<nav class="fixed top-0 w-full z-50 bg-[#fcf9f8]/80 dark:bg-[#1b1c1c]/80 backdrop-blur-xl">
+  <div class="flex justify-between items-center w-full px-6 md:px-12 py-8 max-w-[1920px] mx-auto">
+    <a href="/" class="font-['Noto_Serif'] text-xl font-light tracking-[0.2em] text-[#1b1c1c] dark:text-[#fcf9f8] hover:opacity-80 transition-opacity">
+      THE EDITORIAL LENS
+    </a>
+    <div class="hidden md:flex items-center gap-12">
+      <a class={currentPage === 'gallery' ? activeClass : inactiveClass} href="/gallery">GALLERY</a>
+      <a class={currentPage === 'studio' ? activeClass : inactiveClass} href="#">STUDIO</a>
+      <a class={currentPage === 'journal' ? activeClass : inactiveClass} href="/journal">JOURNAL</a>
+      <a class={currentPage === 'contact' ? activeClass : inactiveClass} href="#">CONTACT</a>
+    </div>
+    <button class="bg-primary text-on-primary px-8 py-4 text-[10px] tracking-[0.2em] font-label uppercase hover:opacity-90 active:scale-[0.99] transition-all duration-300">
+      BOOK SESSION
+    </button>
+  </div>
+</nav>

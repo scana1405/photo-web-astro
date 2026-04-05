@@ -1,0 +1,141 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Navbar from '../components/Navbar.astro';
+import Footer from '../components/Footer.astro';
+---
+
+<Layout title="Journal | THE EDITORIAL LENS" description="Chronicles of the visual arts — monthly reflections on light and life from The Editorial Lens.">
+  <Navbar currentPage="journal" />
+
+  <main class="pt-32 pb-24">
+    <!-- Featured Article -->
+    <section class="px-6 md:px-12 mb-32 max-w-[1920px] mx-auto">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-0 items-center">
+        <div class="lg:col-span-7 aspect-[3/2] overflow-hidden bg-surface-container-highest">
+          <img
+            class="w-full h-full object-cover transition-transform duration-[2000ms] hover:scale-105"
+            src="https://lh3.googleusercontent.com/aida-public/AB6AXuAX6jle7laTnuINqgoUn6SF5R9jQYZq6RlClMtBU5Gym71wD4Y8HgLBlKrZjGicH3E1pmuQC0FmJtzmAp_BATsMrt27piks678Mk9akCRNV9U26Ex3M5GxhrHW7LADzjDtZDTyBsW79IMUkN11wDWmyI7rke2h2NOqCurwcgBcv5JFMSxi_WbvTGz-lNdA364uX0kqEhmX_rg_MtD0XI91djUfKykBXm9nGTBRUnyhe-XXMhSAQ_FPDoZfe9skSDrSYyZaFsiTtLQhN"
+            alt="Moody cinematic portrait of an artist in a sun-drenched studio with soft particles of dust dancing in the warm light"
+          />
+        </div>
+        <div class="lg:col-span-5 lg:-ml-12 z-10 bg-surface p-12 lg:p-20 shadow-none">
+          <span class="text-secondary font-label text-[10px] uppercase tracking-[0.2em] mb-6 block">FEATURED STORY</span>
+          <h1 class="font-headline text-on-surface text-5xl lg:text-7xl leading-[1.1] mb-8 font-light italic">The Silent Language of Light</h1>
+          <p class="text-on-surface-variant text-lg leading-relaxed mb-10 font-light">
+            A deep dive into the mastery of natural illumination and how the golden hour transforms a simple frame into a narrative of timelessness. We go behind the scenes of our latest series in the Tuscan highlands.
+          </p>
+          <a class="group inline-flex items-center gap-4 text-sm font-semibold tracking-widest text-on-surface uppercase" href="#">
+            <span>Read the Entry</span>
+            <div class="w-12 h-px bg-secondary group-hover:w-20 transition-all duration-500"></div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Journal Content Navigation / Filters -->
+    <section class="px-6 md:px-12 mb-16 max-w-[1920px] mx-auto flex flex-col md:flex-row justify-between items-end border-b border-outline-variant/10 pb-4">
+      <div>
+        <h2 class="font-headline text-4xl font-light mb-2">Recent Entries</h2>
+        <p class="text-on-surface-variant font-label text-xs uppercase tracking-widest">Chronicles of the visual arts</p>
+      </div>
+      <div class="flex gap-8 mt-8 md:mt-0 font-label text-[10px] tracking-widest uppercase text-on-surface-variant">
+        <a class="text-secondary" href="#">All Stories</a>
+        <a class="hover:text-secondary transition-colors" href="#">Technical</a>
+        <a class="hover:text-secondary transition-colors" href="#">Behind the Lens</a>
+        <a class="hover:text-secondary transition-colors" href="#">Travel</a>
+      </div>
+    </section>
+
+    <!-- Article Grid -->
+    <section class="px-6 md:px-12 max-w-[1920px] mx-auto">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-y-24 gap-x-12">
+        <!-- Entry 01 -->
+        <article class="flex flex-col group">
+          <div class="aspect-[3/4] overflow-hidden mb-8 bg-surface-container-highest">
+            <img
+              class="w-full h-full object-cover transition-transform duration-[1500ms] group-hover:scale-105"
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuBRfrxxFYMLjW6Tk_bKp_Kf6DF6t4ofYG1KDdH6tK5cFinCmShXeRPZ4G2HetoAIvrMkeWvRBLBietvvGfP0wiCswBcz5YYjvPW6mJ82Zk5gyz0deCGHRolK9IxQa7dHVQjbf0ceip__cCxZAdikfqxADOtVBlLsUb9vrQoV1YpXdNDnW7-w4NqLEoQJUO-AIrWb1BsHEIZPPG2bmzl1NJbg30gbIBlalbjPzMTUcntcVK_eX2Xyx0KPpiHy_IvCLRBO0gvqKU6ZvuW"
+              alt="Black and white close-up of a vintage analog camera on a wooden desk with atmospheric shadows"
+            />
+          </div>
+          <div class="px-2">
+            <div class="flex justify-between items-baseline mb-4">
+              <span class="text-[10px] font-label uppercase tracking-widest text-secondary">Technical</span>
+              <span class="text-[10px] font-label uppercase tracking-widest text-on-surface-variant/60">Oct 24, 2024</span>
+            </div>
+            <h3 class="font-headline text-2xl font-light mb-4 group-hover:italic transition-all duration-300">Analog vs Digital: The Grain of Truth</h3>
+            <p class="text-on-surface-variant text-sm leading-relaxed mb-6 font-light line-clamp-3">
+              Exploring why we still return to film for our most personal editorial commissions, and how the texture of silver halide affects emotional resonance.
+            </p>
+            <a class="text-[10px] font-label uppercase tracking-widest text-on-surface border-b border-secondary pb-1 self-start" href="#">View Story</a>
+          </div>
+        </article>
+
+        <!-- Entry 02 (Asymmetric offset) -->
+        <article class="flex flex-col group lg:mt-12">
+          <div class="aspect-[1/1] overflow-hidden mb-8 bg-surface-container-highest">
+            <img
+              class="w-full h-full object-cover transition-transform duration-[1500ms] group-hover:scale-105"
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuCuBfF2F2aWkAu1Bs48zGjyznWRErm_Xz_azDrCpwpW3huyLq6v22XpK4mgZgDJ1XpClgqrpb3lLmnik_2bN76lFxVr7mMZb05iEgdSaJk8KiWlbQIjnUwcaEygm-gyvr9MtFqPP7wE6viI7fhjqOArMritepx8FG2TQ6FnoEiwYy7gN7NxdsIxhEtEa3uHKmgKb5ExT2KGvTJNR6dxntHPKuEB5ZRy0SyuR92GpDtBNGxCbHcy8NxMbM0dObHXoh62k8uVavJoKeKc"
+              alt="Dramatic landscape of rugged cliffs overlooking a misty ocean at dawn with cool blue tones"
+            />
+          </div>
+          <div class="px-2">
+            <div class="flex justify-between items-baseline mb-4">
+              <span class="text-[10px] font-label uppercase tracking-widest text-secondary">Travel</span>
+              <span class="text-[10px] font-label uppercase tracking-widest text-on-surface-variant/60">Oct 12, 2024</span>
+            </div>
+            <h3 class="font-headline text-2xl font-light mb-4 group-hover:italic transition-all duration-300">Shadows of the North</h3>
+            <p class="text-on-surface-variant text-sm leading-relaxed mb-6 font-light line-clamp-3">
+              A photographic journey through the Faroe Islands, capturing the isolation and raw power of the Atlantic coastline through a wide-angle lens.
+            </p>
+            <a class="text-[10px] font-label uppercase tracking-widest text-on-surface border-b border-secondary pb-1 self-start" href="#">View Story</a>
+          </div>
+        </article>
+
+        <!-- Entry 03 -->
+        <article class="flex flex-col group">
+          <div class="aspect-[3/4] overflow-hidden mb-8 bg-surface-container-highest">
+            <img
+              class="w-full h-full object-cover transition-transform duration-[1500ms] group-hover:scale-105"
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuAFUzIR6sz_YUPmLPn6qfnsp0zkdXAixaPmQtn1crCm1Y_j0ETD64QtLyOkrYtM-SOJ9DabBhwRiqIVcHzLr4MyyMCL7jZM3ykcKFUm5dKpoI3EdMks3VEC9PepV2mmX1K9W0Rc0fsP2d6zu5zm7zWqPUPZ5js1Hhzn6J7kN1DwFCqH7Lha6S0G8qUmR403RYYiDDGYtsDj5YGM9Yv0DVbHZ6t9f-Z3Ksjjh-sDsWuHgw9XFLQnwiZ6QuiC7QhFfyiXxMCAvPaIHEmm"
+              alt="Fashion model wearing minimalist silk clothing posing in a stark white architectural space with harsh shadows"
+            />
+          </div>
+          <div class="px-2">
+            <div class="flex justify-between items-baseline mb-4">
+              <span class="text-[10px] font-label uppercase tracking-widest text-secondary">Behind the Lens</span>
+              <span class="text-[10px] font-label uppercase tracking-widest text-on-surface-variant/60">Sept 28, 2024</span>
+            </div>
+            <h3 class="font-headline text-2xl font-light mb-4 group-hover:italic transition-all duration-300">Minimalism in Fashion</h3>
+            <p class="text-on-surface-variant text-sm leading-relaxed mb-6 font-light line-clamp-3">
+              Deconstructing our latest collaboration with VOGUE, focusing on how subtraction in the frame adds value to the subject.
+            </p>
+            <a class="text-[10px] font-label uppercase tracking-widest text-on-surface border-b border-secondary pb-1 self-start" href="#">View Story</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Newsletter / Subscription Tonal Shift -->
+    <section class="mt-40 bg-surface-container-low py-32 px-6 md:px-12">
+      <div class="max-w-2xl mx-auto text-center">
+        <span class="text-secondary font-label text-[10px] uppercase tracking-[0.3em] mb-8 block">THE JOURNAL DIGEST</span>
+        <h2 class="font-headline text-5xl font-light mb-10 italic">Monthly reflections on light and life.</h2>
+        <form class="flex flex-col md:flex-row gap-0 border-b border-on-surface/20 pb-2">
+          <input
+            class="bg-transparent border-none focus:ring-0 w-full font-label text-[10px] tracking-widest placeholder:text-on-surface-variant/40"
+            placeholder="YOUR EMAIL ADDRESS"
+            type="email"
+          />
+          <button class="font-label text-[10px] tracking-[0.2em] uppercase font-bold text-on-surface whitespace-nowrap px-4 hover:text-secondary transition-colors">
+            Subscribe
+          </button>
+        </form>
+        <p class="mt-6 text-on-surface-variant text-[10px] tracking-widest uppercase font-light">Join 12,000 curators and artists.</p>
+      </div>
+    </section>
+  </main>
+
+  <Footer />
+</Layout>
